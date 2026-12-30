@@ -1,0 +1,36 @@
+version: 1
+project:
+  name: "Unconditional Finiteness of s-Cullen Repunits (Grantham & Graves, arXiv:2009.04052)"
+  description: >-
+    Unconditional Lean 4 (v4.36.0) formalization of Grantham & Graves (Journal of Integer
+    Sequences 24 (2021), Art. 21.5.3; arXiv:2009.04052), proving via lsernau/abc-lean
+    (Theorems.abc_finite) that aside from two explicit infinite families (n = 1 and
+    (n, q) = (2, 3) via Euler's square triangular numbers), only finitely many tuples
+    (s, n, b, q) with s, b >= 2 and n, q >= 3 satisfy n * s^n + 1 = (b^q - 1) / (b - 1),
+    and that for every fixed s >= 2 only finitely many s-Cullen numbers are repunits.
+  license: MIT
+authors:
+  - name: "Magicalliuning"
+    github: "Magicalliuning"
+classification:
+  arxiv:
+    - math.NT
+  msc2020:
+    - "11B83"
+    - "11D61"
+    - "11D75"
+sources:
+  - title: "The abc Conjecture Implies That Only Finitely Many s-Cullen Numbers Are Repunits"
+    authors:
+      - name: "Jon Grantham"
+      - name: "Hester Graves"
+    identifier: "arXiv:2009.04052"
+    relationship: formalizes
+related_formalizations:
+  - name: "lsernau/abc-lean"
+    url: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    relationship: builds-on
+automation:
+  methods:
+    - ai-assisted
+  notes: "Lean 4.36.0 unconditional proof verified with zero sorry and standard axioms."

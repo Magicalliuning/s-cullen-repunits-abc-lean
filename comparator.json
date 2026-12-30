@@ -1,0 +1,19 @@
+{
+  "challenge_module": "SCullenRepunits.Statement",
+  "solution_module": "SCullenRepunits",
+  "theorem_names": [
+    "SCullenRepunits.s_cullen_repunit_len3_finite",
+    "SCullenRepunits.s_cullen_repunit_len_ge4_finite",
+    "SCullenRepunits.s_cullen_repunit_tuples_finite",
+    "SCullenRepunits.s_cullen_repunits_finite",
+    "SCullenRepunits.s_cullen_repunit_fixed_s_finite",
+    "SCullenRepunits.s_cullen_infinite_family_n1",
+    "SCullenRepunits.s_cullen_infinite_family_n2_len3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

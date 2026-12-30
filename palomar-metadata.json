@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "title": "Unconditional Finiteness of s-Cullen Repunits (Grantham & Graves, arXiv:2009.04052)",
+  "repository": "Magicalliuning/s-cullen-repunits-abc-lean",
+  "license": "MIT",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "upstream_dependencies": [
+    {
+      "name": "Arithmetic",
+      "repository": "lsernau/abc-lean",
+      "rev": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+      "license": "MIT",
+      "declaration": "Theorems.abc_finite",
+      "independent_verification": "https://math.mit.edu/~drew/abc-lean/"
+    }
+  ],
+  "target": {
+    "source": "arXiv:2009.04052",
+    "journal": "Journal of Integer Sequences, Vol. 24 (2021), Article 21.5.3",
+    "title": "The abc Conjecture Implies That Only Finitely Many s-Cullen Numbers Are Repunits",
+    "authors": [
+      "Jon Grantham",
+      "Hester Graves"
+    ],
+    "declarations": [
+      "SCullenRepunits.s_cullen_repunit_len3_finite",
+      "SCullenRepunits.s_cullen_repunit_len_ge4_finite",
+      "SCullenRepunits.s_cullen_repunit_tuples_finite",
+      "SCullenRepunits.s_cullen_repunits_finite",
+      "SCullenRepunits.s_cullen_repunit_fixed_s_finite",
+      "SCullenRepunits.s_cullen_infinite_family_n1",
+      "SCullenRepunits.s_cullen_infinite_family_n2_len3"
+    ],
+    "msc": ["11B83", "11D61", "11D75"]
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_tokens_checked": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "custom_axioms": 0
+  },
+  "notes": "Unconditional Lean 4.36.0 formalization of all results in Grantham & Graves (JIS 24 (2021), Art. 21.5.3; arXiv:2009.04052) via lsernau/abc-lean (Theorems.abc_finite)."
+}
